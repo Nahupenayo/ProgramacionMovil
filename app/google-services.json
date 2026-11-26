@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "886130025249",
+    "project_id": "yerbamate-fda69",
+    "storage_bucket": "yerbamate-fda69.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:886130025249:android:d8485755a537efcafa9460",
+        "android_client_info": {
+          "package_name": "com.example.yerbamate"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBY5YVpm-mfQK_YcouLokv8Md3jprJAI6Q"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

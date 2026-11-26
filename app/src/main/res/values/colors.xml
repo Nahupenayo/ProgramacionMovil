@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+
+    <color name="verde_boton">#88DC65</color>
+    <color name="verde_oscuro">#23631F</color>
+    <color name="verde_fondo">#C8E6C9</color>
+    <color name="verde_claro">#E8F5E9</color>
+
+
+    <color name="naranja_pendiente">#FFA726</color>
+    <color name="verde_entregado">#66BB6A</color>
+    <color name="rojo_cancelado">#EF5350</color>
+
+
+    <color name="gris_texto">#666666</color>
+    <color name="fondo_login">#CC807777</color>
+</resources>

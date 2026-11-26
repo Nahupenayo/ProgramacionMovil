@@ -1,0 +1,74 @@
+<resources>
+    <string name="app_name">YervaMate</string>
+
+    <!-- Login (MainActivity) -->
+    <string name="login_titulo">Iniciar Sesión</string>
+    <string name="login_usuario">Usuario</string>
+    <string name="login_hint_correo">Ingrese su e-mail</string>
+    <string name="login_contrasena">Contraseña</string>
+    <string name="login_hint_contrasena">Ingrese su contraseña</string>
+    <string name="login_ingresar">Ingresar</string>
+    <string name="login_otras_opciones">O ingresar con</string>
+    <string name="login_bienvenido_de_nuevo">¡Bienvenido de nuevo!</string>
+    <string name="login_cuenta_creada">¡Cuenta creada! Bienvenido</string>
+    <string name="login_contrasena_incorrecta">Contraseña incorrecta</string>
+    <string name="login_error_crear_cuenta">No se pudo crear la cuenta</string>
+
+    <!-- Pedido nuevo (HomeActivity) -->
+    <string name="home_bienvenida">BIENVENIDO A YERBA MATE</string>
+    <string name="home_apellido">Apellido</string>
+    <string name="home_hint_apellido">Ingrese su apellido</string>
+    <string name="home_marca">Marca de Yerba</string>
+    <string name="home_cantidad">Cantidad de paquetes</string>
+    <string name="home_hint_cantidad">Ingrese cantidad</string>
+    <string name="home_tamano">Tamaño del paquete</string>
+    <string name="home_peso_1kg">1 kg</string>
+    <string name="home_peso_medio_kg">1/2 kg</string>
+    <string name="home_entrega">Tipo de entrega</string>
+    <string name="home_retiro">Retiro por el local</string>
+    <string name="home_envio">Envío a domicilio</string>
+    <string name="home_forma_pago">Forma de pago</string>
+    <string name="home_efectivo">Efectivo</string>
+    <string name="home_tarjeta">Tarjeta</string>
+    <string name="home_btn_confirmar">Confirmar Pedido</string>
+    <string name="home_btn_ver_pedidos">Ver mis Pedidos</string>
+    <string name="home_error_cantidad_invalida">Ingrese una cantidad válida</string>
+    <string name="home_error_cantidad_cero">La cantidad debe ser mayor a 0</string>
+    <string name="home_error_seleccion">Seleccione tamaño, entrega y forma de pago</string>
+    <string name="home_pedido_confirmado">¡Pedido confirmado! Total: $%1$.2f</string>
+    <string name="home_error_guardar">Error al guardar el pedido</string>
+
+    <string-array name="marcas_yerba">
+        <item>Rosamonte</item>
+        <item>CBSé</item>
+        <item>Taragüí</item>
+        <item>La Merced</item>
+        <item>Playadito</item>
+        <item>Cruz de Malta</item>
+    </string-array>
+
+    <!-- Historial (HistorialActivity y PedidoAdaptador) -->
+    <string name="historial_titulo">Historial de Pedidos</string>
+    <string name="historial_filtro_todos">Todos</string>
+    <string name="historial_filtro_pendientes">Pendientes</string>
+    <string name="historial_filtro_entregados">Entregados</string>
+    <string name="historial_btn_volver">Volver al Inicio</string>
+    <string name="historial_sin_pedidos">No hay pedidos para mostrar</string>
+    <string name="pedido_cantidad">Cantidad: %1$d paquetes</string>
+    <string name="pedido_precio">Precio: $%1$.2f</string>
+    <string name="pedido_fecha">Fecha: %1$s</string>
+    <string name="pedido_btn_estado">Entregado</string>
+    <string name="dialogo_estado_titulo">Cambiar estado del pedido</string>
+    <string name="estado_actualizado">Estado actualizado a: %1$s</string>
+    <string name="error_actualizar_estado">Error al actualizar estado</string>
+    <string name="dialogo_eliminar_titulo">Eliminar pedido</string>
+    <string name="dialogo_eliminar_mensaje">¿Está seguro que desea eliminar este pedido?</string>
+    <string name="pedido_eliminado">Pedido eliminado</string>
+    <string name="error_eliminar_pedido">Error al eliminar pedido</string>
+
+    <!-- Comunes -->
+    <string name="accion_eliminar">Eliminar</string>
+    <string name="accion_cancelar">Cancelar</string>
+    <string name="error_usuario_no_encontrado">Error: Usuario no encontrado</string>
+    <string name="error_campos_vacios">Por favor complete todos los campos</string>
+</resources>
